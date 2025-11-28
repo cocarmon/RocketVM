@@ -1,0 +1,32 @@
+//Symbol Name		Page Address
+//----------------	------------
+//	ASCII_1                 2054
+//	ASCII_2                 2055
+//	ASCII_CR                205B
+//	ASCII_L                 2056
+//	ASCII_LF                205A
+//	ASCII_a                 2057
+//	ASCII_z                 2058
+//	BUF_PATH                20F3
+//	CONST_32                2059
+//	CRLF                    20F1
+//	DO_2048                 201A
+//	DO_LOAD_PATH            2026
+//	DO_ROGUE                2020
+//	LOAD_FAIL               203E
+//	MSG_ASKPATH             20DD
+//	MSG_LOADERR             20E4
+//	MSG_MENU                20A0
+//	MSG_PROMPT              20C8
+//	MSG_TITLE               2083
+//	MSG_UNKNOWN             20CB
+//	PATH_2048               205C
+//	PATH_ROGUE              2070
+//	PROMPT                  2004
+//	RL_END                  2034
+//	RL_NEXT                 2029
+//	SAV_R7_UP               2052
+//	STACK_TOP               2053
+//	START                   2000
+//	TOUPPER                 2041
+//	TU_DONE                 2050
